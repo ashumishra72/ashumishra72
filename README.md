@@ -18,8 +18,8 @@ Computer Vision • Robotics • Deep Learning • Generative AI
 - 🔬 Passionate about Artificial Intelligence and Machine Learning.
 - 🤖 Interested in Computer Vision, Robotics and Intelligent Systems.
 - 🌱 Exploring Generative AI, Deep Learning and Reinforcement Learning.
-- 🤝 Open to research collaborations.
+- 🤝 Open to research collaborations and innovative opportunities.
 - 📫 Reach me at **ashu13.cuh2024@gmail.com**
-- 🌐 [Personal Portfolio](https://ashumishra72.github.io/ashutoshmishra.com/#)
+- 🌐 My Website: [Personal Portfolio](https://ashumishra72.github.io/ashutoshkumar.github.io/)
 
 <br clear="all"/>
