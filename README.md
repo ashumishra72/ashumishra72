@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="./assets/coding.webp" width="100%" alt="Coding Workspace"/>
-</p>
 
 <h1 align="center">Hi 👋, I'm Ashutosh Kumar</h1>
 
